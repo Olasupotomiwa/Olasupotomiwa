@@ -1,29 +1,29 @@
 ### Hi there 👋  
-## Frontend Engineer | Web & Mobile Specialist
+## Impact-Driven Frontend & Mobile Engineer
 
 ---
 
 <div align="left">
 
-I'm **Tomiwa Olasupo**, a Frontend Engineer dedicated to building high-performance, scalable web and mobile applications. My expertise lies deep within the **React ecosystem**, where I turn complex technical requirements into fluid, user-centric experiences.
+I'm **Tomiwa Olasupo**, a Frontend Software Engineer at **Moremonee**. I specialize in building scalable, high-performance web and mobile applications within the React ecosystem. 
 
-I am a strong advocate for type safety and maintainable architecture, consistently leveraging **TypeScript** and **Tailwind CSS** to build robust interfaces that look great on any device.
+My work is driven by the goal of turning complex technical challenges into polished, user-centric solutions. At Moremonee, I have focused on architecting robust financial workflows and developing **high-grade administrative dashboards** that streamline complex banking operations.
 
 ---
 
 ### 🚀 What I Work With
 
 - 🖥️ **Frontend**: React, Next.js, TypeScript, Tailwind CSS, Shadcn UI
-- 🧠 **State Management**: Context API, Zustand, Redux
+- 📊 **Dashboards**: Specialized in high-grade, data-intensive admin portals and banking interfaces
 - 📱 **Mobile**: React Native (Expo & CLI)
-- 🛠️ **Backend/BaaS**: Supabase (Auth, Database, Storage), Node.js
-- 🔧 **Tools & DevOps**: Git, GitHub, Figma, Vercel
+- 🔧 **Stack**: Supabase (BaaS), Node.js, Git, GitHub
 
 ---
 
-I value **clean code**, **performance optimization**, and **continuous learning**. Whether I'm architecting a new finance workflow or optimizing real-time data flows, I focus on writing efficient code that solves real-world problems. 
-
-I’m always looking to collaborate on innovative projects that push the boundaries of what's possible on the web and mobile.
+### 🏆 Key Achievements at Moremonee
+- **High-Grade Dashboards**: Designed and implemented sophisticated admin portals for POS terminal management and banking infrastructure.
+- **Finance Workflows**: Successfully completed the end-to-end development of critical finance-related flows, improving operational efficiency.
+- **System Architecture**: Optimized frontend performance for banking applications, ensuring a seamless experience across web and mobile platforms.
 
 **Let’s connect and build something meaningful together.**
 
@@ -46,25 +46,21 @@ I’m always looking to collaborate on innovative projects that push the boundar
   <img alt="TailwindCSS" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="Redux" src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" />
-  <img alt="React Native" src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 </p>
 
 ---
 
-### 📊 GitHub Stats  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Olasupotomiwa&count_private=true&show_icons=true&include_all_commits=true&theme=merko)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Olasupotomiwa&layout=compact&theme=merko)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Olasupotomiwa&theme=merko&hide_border=true)  
+### 📊 Activity & Stats  
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Olasupotomiwa&bg_color=ffffff&color=007acc&line=007acc&point=007acc&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</p>
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/Olasupotomiwa/count.svg?" alt="visitors count" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Olasupotomiwa&show_icons=true&count_private=true&include_all_commits=true&theme=merko" alt="GitHub Stats" />
 </p>
 
 ---
 
 ### 🌐 Connect With Me  
 <p align="center">
-  <a href="https://www.linkedin.com/in/tomiwa-olasupo-377053352/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/Tomiwaolasupo_"><img alt="X" src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" /></a>
-</p>
+  <a href="
