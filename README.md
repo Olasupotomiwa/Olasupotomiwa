@@ -5,7 +5,7 @@
 
 <div align="left">
 
-I'm **Tomiwa Olasupo**, a Frontend Engineer dedicated to building high-performance, scalable web and mobile applications. My expertise lies deep within the **React ecosystem**, where I turn complex technical requirements into fluid, user-centric experiences.
+I'm **Tomiwa Olasupo**, a Frontend Engineer dedicated to building high-performance, scalable web and mobile applications. My expertise lies deep within the **Frontend ecosystem**, where I turn complex technical requirements into fluid, user-centric experiences.
 
 I am a strong advocate for type safety and maintainable architecture, consistently leveraging **TypeScript** and **Tailwind CSS** to build robust interfaces that look great on any device.
 
@@ -16,7 +16,7 @@ I am a strong advocate for type safety and maintainable architecture, consistent
 - 🖥️ **Frontend**: React, Next.js, TypeScript, Tailwind CSS, Shadcn UI
 - 🧠 **State Management**: Context API, Zustand, Redux
 - 📱 **Mobile**: React Native (Expo & CLI)
-- 🛠️ **Backend/BaaS**: Supabase (Auth, Database, Storage), Node.js
+- 🛠️ **Backend/BaaS**: Supabase (Auth, Database, Storage)
 - 🔧 **Tools & DevOps**: Git, GitHub, Figma, Vercel
 
 ---
